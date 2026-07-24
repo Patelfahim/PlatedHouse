@@ -70,7 +70,7 @@ export default function AdminProducts() {
       ) : products.length === 0 ? (
         <EmptyState icon="diamond" title="No products found" description="Try a different search or add your first product." />
       ) : (
-        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-y-auto">
+        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-y-scroll">
           <div className="overflow-x-auto">
             <table className="w-full text-left">
               <thead className="bg-surface-container-low">

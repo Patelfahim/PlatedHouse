@@ -77,7 +77,7 @@ export default function AdminCustomers() {
               </thead>
               <tbody>
                 {customers.map((c) => (
-                  <tr key={c._id} className="border-b border-outline-variant/20 overflow-auto hover:bg-surface-container-low/40">
+                  <tr key={c._id} className="border-b border-outline-variant/20 overflow-y-scroll hover:bg-surface-container-low/40">
                     <td className="py-3 px-4">
                       <button onClick={() => openCustomer(c)} className="font-body-md text-sm text-on-surface hover:text-primary text-left">
                         {c.name}<br /><span className="text-xs text-on-surface-variant opacity-70">{c.email}</span>
