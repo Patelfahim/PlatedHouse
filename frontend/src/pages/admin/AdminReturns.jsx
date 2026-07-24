@@ -168,20 +168,23 @@ export default function AdminReturns() {
                     key={r._id}
                     className="border-b border-outline-variant/20 hover:bg-surface-container-low/40"
                   >
-                    <td className="py-3 px-4 font-body-md text-sm text-on-surface">
-                      {r.user?.name}
-                      <br />
-                      <span className="opacity-60 text-xs">
-                        {r.user?.email}
+                    <td className="py-3 px-4 font-body-md text-sm text-on-surface min-w-0">
+                      <div className="flex flex-col leading-tight">
+                        <span className="truncate">{r.user?.name}</span>
+                        <span className="opacity-60 text-xs truncate">
+                          {r.user?.email}
+                        </span>
+                      </div>
+                    </td>
+                    <td className="py-3 px-4 font-label-sm text-label-sm text-primary min-w-0">
+                      <span className="truncate block">
+                        {r.order?.orderNumber}
                       </span>
                     </td>
-                    <td className="py-3 px-4 font-label-sm text-label-sm text-primary">
-                      {r.order?.orderNumber}
-                    </td>
-                    <td className="py-3 px-4 font-body-md text-sm text-on-surface-variant">
+                    <td className="py-3 px-4 font-body-md text-sm text-on-surface-variant whitespace-nowrap">
                       {r.items?.length} item(s)
                     </td>
-                    <td className="py-3 px-4 font-body-md text-sm text-on-surface-variant max-w-[200px] truncate">
+                    <td className="py-3 px-4 font-body-md text-sm text-on-surface-variant max-w-[160px] lg:max-w-[240px] truncate min-w-0">
                       {r.reason}
                     </td>
                     <td className="py-3 px-4 font-body-md text-sm text-on-surface-variant">

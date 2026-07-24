@@ -188,7 +188,7 @@ export default function AdminLayout() {
           document.body,
         )}
 
-      <main className="flex-1 lg:ml-64 p-margin-mobile md:p-unit-xl pt-20 lg:pt-unit-xl">
+      <main className="flex-1 lg:ml-64 p-margin-mobile md:p-unit-xl pt-20 lg:pt-unit-xl max-w-full overflow-x-hidden">
         <Outlet />
       </main>
     </div>
