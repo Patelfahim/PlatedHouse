@@ -62,7 +62,7 @@ export default function AdminCustomers() {
       ) : customers.length === 0 ? (
         <EmptyState icon="groups" title="No customers found" />
       ) : (
-        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-y-auto">
+        <div className="bg-white border border-outline-variant/40 rounded-xl ">
           <div className="overflow-x-auto">
             <table className="w-full text-left">
               <thead className="bg-surface-container-low">
@@ -77,7 +77,7 @@ export default function AdminCustomers() {
               </thead>
               <tbody>
                 {customers.map((c) => (
-                  <tr key={c._id} className="border-b border-outline-variant/20 hover:bg-surface-container-low/40">
+                  <tr key={c._id} className="border-b border-outline-variant/20 overflow-auto hover:bg-surface-container-low/40">
                     <td className="py-3 px-4">
                       <button onClick={() => openCustomer(c)} className="font-body-md text-sm text-on-surface hover:text-primary text-left">
                         {c.name}<br /><span className="text-xs text-on-surface-variant opacity-70">{c.email}</span>

@@ -41,7 +41,7 @@ export default function AdminProducts() {
 
   return (
     <div>
-      <div className="flex items-center justify-between flex-wrap gap-unit-sm mb-unit-lg overflow-y-auto">
+      <div className="flex items-center justify-between flex-wrap gap-unit-sm mb-unit-lg">
         <div>
           <h1 className="font-headline-lg text-headline-lg text-on-surface">Inventory</h1>
           <p className="font-body-md text-sm text-on-surface-variant">{meta.count} products total</p>
@@ -70,7 +70,7 @@ export default function AdminProducts() {
       ) : products.length === 0 ? (
         <EmptyState icon="diamond" title="No products found" description="Try a different search or add your first product." />
       ) : (
-        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-hidden">
+        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-y-auto">
           <div className="overflow-x-auto">
             <table className="w-full text-left">
               <thead className="bg-surface-container-low">
