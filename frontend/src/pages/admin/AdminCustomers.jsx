@@ -62,7 +62,7 @@ export default function AdminCustomers() {
       ) : customers.length === 0 ? (
         <EmptyState icon="groups" title="No customers found" />
       ) : (
-        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-hidden">
+        <div className="bg-white border border-outline-variant/40 rounded-xl overflow-y-auto">
           <div className="overflow-x-auto">
             <table className="w-full text-left">
               <thead className="bg-surface-container-low">

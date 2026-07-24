@@ -41,7 +41,7 @@ export default function AdminProducts() {
 
   return (
     <div>
-      <div className="flex items-center justify-between flex-wrap gap-unit-sm mb-unit-lg">
+      <div className="flex items-center justify-between flex-wrap gap-unit-sm mb-unit-lg overflow-y-auto">
         <div>
           <h1 className="font-headline-lg text-headline-lg text-on-surface">Inventory</h1>
           <p className="font-body-md text-sm text-on-surface-variant">{meta.count} products total</p>
