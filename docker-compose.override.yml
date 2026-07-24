@@ -1,0 +1,28 @@
+version: "3.9"
+
+# Override for local development — enables hot-reload via volume mounts
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+    command: npx nodemon server.js
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_PROXY_TARGET=http://backend:5000
+      - VITE_API_URL=/api
+    command: npx vite --host 0.0.0.0 --port 5173
+    ports:
+      - "5173:5173"

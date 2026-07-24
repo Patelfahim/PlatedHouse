@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#ffe088"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#fcf9f8"/>
+  <circle cx="32" cy="33" r="21" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+  <text x="32" y="33" text-anchor="middle" dominant-baseline="central"
+        font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700"
+        fill="url(#g)" letter-spacing="0.5">PH</text>
+  <path d="M47 14 L48.6 17.8 L52.5 19.3 L48.6 20.8 L47 24.6 L45.4 20.8 L41.5 19.3 L45.4 17.8 Z" fill="url(#g)"/>
+</svg>
